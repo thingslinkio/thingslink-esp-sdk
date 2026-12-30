@@ -47,10 +47,10 @@ No external libraries are required. Installing `ArduinoJson` is completely optio
 
 Install directly from GitHub today:
 
-1. **ZIP Import**: Download the repository archive from <https://github.com/chenbaiju/thingslink-esp-sdk> (**Code -> Download ZIP**), then open **Sketch -> Include Library -> Add .ZIP Library...** in Arduino IDE.
+1. **ZIP Import**: Download the repository archive from <https://github.com/thingslinkio/thingslink-esp-sdk> (**Code -> Download ZIP**), then open **Sketch -> Include Library -> Add .ZIP Library...** in Arduino IDE.
 2. **Git Clone**: Clone directly into your Arduino `libraries` folder:
    ```bash
-   git clone https://github.com/chenbaiju/thingslink-esp-sdk.git ~/Documents/Arduino/libraries/ThingsLink_ESP_SDK
+   git clone https://github.com/thingslinkio/thingslink-esp-sdk.git ~/Documents/Arduino/libraries/ThingsLink_ESP_SDK
    ```
    *(Once indexed by the Arduino Library Manager, searching for `ThingsLink_ESP_SDK` will also be supported.)*
 3. Select your ESP32 or ESP8266 board under **Tools -> Board**.
@@ -67,7 +67,7 @@ board = esp32-s3-devkitc-1
 framework = arduino
 board_build.partitions = min_spiffs.csv
 lib_deps =
-  https://github.com/chenbaiju/thingslink-esp-sdk.git#v0.1.0
+  https://github.com/thingslinkio/thingslink-esp-sdk.git#v0.1.0
 ```
 
 For ESP8266:
@@ -79,7 +79,7 @@ board = nodemcuv2
 framework = arduino
 board_build.filesystem = littlefs
 lib_deps =
-  https://github.com/chenbaiju/thingslink-esp-sdk.git#v0.1.0
+  https://github.com/thingslinkio/thingslink-esp-sdk.git#v0.1.0
 ```
 
 ---

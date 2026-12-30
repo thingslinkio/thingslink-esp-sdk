@@ -47,10 +47,10 @@
 
 可通过 GitHub 立即安装：
 
-1. **ZIP 导入**：前往 <https://github.com/chenbaiju/thingslink-esp-sdk> 点击 **Code -> Download ZIP** 下载压缩包，在 Arduino IDE 中选择 **项目 -> 加载库 -> 添加 .ZIP 库...** 导入。
+1. **ZIP 导入**：前往 <https://github.com/thingslinkio/thingslink-esp-sdk> 点击 **Code -> Download ZIP** 下载压缩包，在 Arduino IDE 中选择 **项目 -> 加载库 -> 添加 .ZIP 库...** 导入。
 2. **Git 克隆**：直接克隆到 Arduino `libraries` 目录：
    ```bash
-   git clone https://github.com/chenbaiju/thingslink-esp-sdk.git ~/Documents/Arduino/libraries/ThingsLink_ESP_SDK
+   git clone https://github.com/thingslinkio/thingslink-esp-sdk.git ~/Documents/Arduino/libraries/ThingsLink_ESP_SDK
    ```
    *（后续上架 Arduino Library Manager 后，亦支持在库管理器中直接搜索 `ThingsLink_ESP_SDK` 安装。）*
 3. 在 **工具 -> 开发板** 中选择对应的 ESP32 或 ESP8266 开发板。
@@ -67,7 +67,7 @@ board = esp32-s3-devkitc-1
 framework = arduino
 board_build.partitions = min_spiffs.csv
 lib_deps =
-  https://github.com/chenbaiju/thingslink-esp-sdk.git#v0.1.0
+  https://github.com/thingslinkio/thingslink-esp-sdk.git#v0.1.0
 ```
 
 ESP8266 示例配置：
@@ -79,7 +79,7 @@ board = nodemcuv2
 framework = arduino
 board_build.filesystem = littlefs
 lib_deps =
-  https://github.com/chenbaiju/thingslink-esp-sdk.git#v0.1.0
+  https://github.com/thingslinkio/thingslink-esp-sdk.git#v0.1.0
 ```
 
 ---
